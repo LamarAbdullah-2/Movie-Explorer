@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --bg-main: #F8F8FB;
+    --bg-card: #FFFFFF;
+    --bg-input: #FFFFFF;
+    --text-main: #0F172A;
+    --text-secondary: #4B5563;
+    --border: #E5E7EB;
+    --primary: #7C3AED;
+    --primary-dark: #5B21B6;
+    --success-bg: #ECFDF5;
+    --success-text: #15803D;
+}
+
+body.dark {
+    --bg-main: #050B14;
+    --bg-card: #0F1724;
+    --bg-input: #070D18;
+    --text-main: #FFFFFF;
+    --text-secondary: #B6BAC8;
+    --border: #263348;
+    --success-bg: #0F2A22;
+    --success-text: #4ADE80;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar */
+.navbar {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    align-items: center;
+    background-color: var(--bg-main);
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: clamp(20px, 2vw, 24px);
+    font-weight: 700;
+    margin-right: auto;
+}
+
+.logo img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.mode-btn {
+    width: 45px;
+    height: 45px;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background-color: var(--bg-card);
+    color: var(--text-main);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Hero */
+.hero {
+    width: 100%;
+    text-align: center;
+    padding: 70px 8% 40px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.about-text {
+    max-width: 650px;
+    margin: 0 auto 35px;
+    color: var(--text-secondary);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Search */
+.search-section {
+    width: min(850px, 100%);
+    margin: 0 auto;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background-color: var(--bg-card);
+    box-shadow: 0 8px 25px rgba(124, 58, 237, 0.15);
+}
+
+.search-box {
+    display: flex;
+    gap: 15px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 16px 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background-color: var(--bg-input);
+    color: var(--text-main);
+    outline: none;
+    font-family: inherit;
+}
+
+.search-box input:focus {
+    border-color: var(--primary);
+}
+
+.search-box button {
+    padding: 16px 35px;
+    border: none;
+    border-radius: 12px;
+    background-color: var(--primary);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: var(--primary-dark);
+}
+
+.hint {
+    margin-top: 15px;
+    color: var(--text-secondary);
+    font-size: 14px;
+}
+
+/* Main */
+main {
+    width: min(1100px, 85%);
+    margin: 25px auto 60px;
+    flex: 1;
+}
+
+#message {
+    margin-bottom: 20px;
+    padding: 15px 20px;
+    border-radius: 12px;
+    display: none;
+}
+
+/* Movie Card */
+.movie-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 28px;
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.movie-card img {
+    width: 220px;
+    max-width: 100%;
+    border-radius: 14px;
+}
+
+.movie-info h2 {
+    font-size: clamp(24px, 3vw, 30px);
+    margin-bottom: 12px;
+}
+
+.movie-info p {
+    color: var(--text-secondary);
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+.movie-info strong {
+    color: var(--text-main);
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid var(--border);
+    padding: 28px 8%;
+    display: flex;
+    justify-content: space-between;
+    color: var(--text-secondary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 18px 6%;
+    }
+
+    .hero {
+        padding: 55px 6% 35px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+    main {
+        width: 90%;
+    }
+
+    .movie-card {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}

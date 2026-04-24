@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="./logo.png" alt="Movie Explorer Logo">
+                <span>Movie</span> Explorer
+            </div>
+
+            <button class="mode-btn" id="modeBtn">🌙</button>
+        </nav>
+
+        <section class="hero">
+            <h1>Find Movies and <span>Discover Details</span></h1>
+
+            <p class="about-text">
+                A simple and easy way to find any movie and view its details in seconds !
+            </p>
+
+            <div class="search-section">
+                <div class="search-box">
+                    <input type="text" id="movieInput" placeholder="Type a movie name...">
+                    <button id="searchBtn">Search</button>
+                </div>
+            </div>
+
+            <p class="hint">Press Enter to search or double-click a movie card to remove it.</p>
+        </section>
+    </header>
+
+    <main>
+        <p id="message"></p>
+
+        <section class="movie-result" id="movieResult">
+            <!-- Movie data will appear here -->
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with ❤️ for movie lovers</p>
+        <p>&copy; 2026 Movie Explorer</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
